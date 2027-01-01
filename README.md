@@ -17,7 +17,7 @@ This repository is where I'll document my learning journey in AI & ML, step by s
 ### The Joy of Computing using Python
 - **Institute:** IIT Ropar
 - **Professor:** Prof. Sudarshan Iyengar
-- **Status:** Enrolling in January 2027
+- **Status:** Enrolled 
 - **Course Start:** 18 January 2027
 - **Course End:** 9 April 2027
 - **Exam:** 16 April 2027
